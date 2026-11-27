@@ -1,0 +1,7 @@
+services:
+  jaipur-tourism:
+    build: .
+    image: jaipur-tourism:local
+    ports:
+      - "8081:80"
+    restart: unless-stopped
